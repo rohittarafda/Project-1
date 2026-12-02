@@ -1,5 +1,5 @@
-const CACHE_NAME = 'dokan-calc-v1';
-const FILES = ['./', './index.html', './manifest.json', './icon.svg'];
+const CACHE_NAME = 'dokan-calc-v2';
+const FILES = ['./', './index.html', './manifest.json', './icon.svg', './icon-192.png', './icon-512.png'];
 
 self.addEventListener('install', function (event) {
   event.waitUntil(
